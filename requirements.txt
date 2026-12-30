@@ -1,0 +1,6 @@
+live2d-py==1.1.1
+glfw==2.11.1
+PyOpenGL==4.0.0
+pillow==13.0.0
+numpy==2.6.0
+pydantic>=2.6,<3

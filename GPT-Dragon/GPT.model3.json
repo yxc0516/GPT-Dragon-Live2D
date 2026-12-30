@@ -1,0 +1,61 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "GPT.moc3",
+    "Textures": [
+      "texture.png"
+    ],
+    "DisplayInfo": "GPT.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "Smile",
+        "File": "Smile.exp3.json"
+      },
+      {
+        "Name": "Wink",
+        "File": "Wink.exp3.json"
+      },
+      {
+        "Name": "Quiet",
+        "File": "Quiet.exp3.json"
+      },
+      {
+        "Name": "Joy",
+        "File": "Joy.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Idle.motion3.json",
+          "FadeInTime": 0.5,
+          "FadeOutTime": 0.5
+        }
+      ],
+      "Face": [
+        {
+          "File": "Face.motion3.json",
+          "FadeInTime": 0.15,
+          "FadeOutTime": 0.18
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

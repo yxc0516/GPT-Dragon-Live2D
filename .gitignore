@@ -1,0 +1,15 @@
+.venv/
+.env*
+__pycache__/
+node_modules/
+build/image2live2d-main/
+build/layers/
+build/parts.json
+build/layout.png
+build/reel/*.png
+build/reel/*.mp4
+*.rgba
+Source/GPT.cmo3
+Source/GPT.png
+/GPT-Dragon-Short.srt
+/GPT-Dragon.mp4

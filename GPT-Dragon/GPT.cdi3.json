@@ -1,0 +1,187 @@
+{
+ "Version": 3,
+ "Parameters": [
+  {
+   "Id": "ParamAngleX",
+   "GroupId": "",
+   "Name": "转头"
+  },
+  {
+   "Id": "ParamAngleY",
+   "GroupId": "",
+   "Name": "抬头"
+  },
+  {
+   "Id": "ParamAngleZ",
+   "GroupId": "",
+   "Name": "歪头"
+  },
+  {
+   "Id": "ParamEyeLOpen",
+   "GroupId": "",
+   "Name": "左眼开闭"
+  },
+  {
+   "Id": "ParamEyeROpen",
+   "GroupId": "",
+   "Name": "右眼开闭"
+  },
+  {
+   "Id": "ParamEyeBallX",
+   "GroupId": "",
+   "Name": "视线左右"
+  },
+  {
+   "Id": "ParamEyeBallY",
+   "GroupId": "",
+   "Name": "视线上下"
+  },
+  {
+   "Id": "ParamMouthOpenY",
+   "GroupId": "",
+   "Name": "开口"
+  },
+  {
+   "Id": "ParamMouthForm",
+   "GroupId": "",
+   "Name": "嘴角"
+  },
+  {
+   "Id": "ParamBodyAngleX",
+   "GroupId": "",
+   "Name": "身体重心"
+  },
+  {
+   "Id": "ParamBreath",
+   "GroupId": "",
+   "Name": "呼吸"
+  },
+  {
+   "Id": "ParamHairBack",
+   "GroupId": "",
+   "Name": "发梢"
+  },
+  {
+   "Id": "ParamWing",
+   "GroupId": "",
+   "Name": "展翼"
+  },
+  {
+   "Id": "ParamTail",
+   "GroupId": "",
+   "Name": "摆尾"
+  },
+  {
+   "Id": "ParamSleeve",
+   "GroupId": "",
+   "Name": "袖摆"
+  },
+  {
+   "Id": "ParamCheek",
+   "GroupId": "",
+   "Name": "脸红"
+  },
+  {
+   "Id": "ParamMouthPucker",
+   "GroupId": "",
+   "Name": "圆唇"
+  },
+  {
+   "Id": "ParamBrowLY",
+   "GroupId": "",
+   "Name": "左眉"
+  },
+  {
+   "Id": "ParamBrowRY",
+   "GroupId": "",
+   "Name": "右眉"
+  }
+ ],
+ "ParameterGroups": [],
+ "Parts": [
+  {
+   "Id": "PartTail",
+   "Name": "Tail"
+  },
+  {
+   "Id": "PartWingR",
+   "Name": "WingR"
+  },
+  {
+   "Id": "PartWingL",
+   "Name": "WingL"
+  },
+  {
+   "Id": "PartBackHair",
+   "Name": "BackHair"
+  },
+  {
+   "Id": "PartNeck",
+   "Name": "Neck"
+  },
+  {
+   "Id": "PartJawShade",
+   "Name": "JawShade"
+  },
+  {
+   "Id": "PartDress",
+   "Name": "Dress"
+  },
+  {
+   "Id": "PartLockR",
+   "Name": "LockR"
+  },
+  {
+   "Id": "PartLockL",
+   "Name": "LockL"
+  },
+  {
+   "Id": "PartCoverL",
+   "Name": "CoverL"
+  },
+  {
+   "Id": "PartCoverR",
+   "Name": "CoverR"
+  },
+  {
+   "Id": "PartHead",
+   "Name": "Head"
+  },
+  {
+   "Id": "PartEyeR",
+   "Name": "EyeR"
+  },
+  {
+   "Id": "PartLidR",
+   "Name": "LidR"
+  },
+  {
+   "Id": "PartEyeL",
+   "Name": "EyeL"
+  },
+  {
+   "Id": "PartLidL",
+   "Name": "LidL"
+  },
+  {
+   "Id": "PartVoice",
+   "Name": "Voice"
+  },
+  {
+   "Id": "PartLips",
+   "Name": "Lips"
+  },
+  {
+   "Id": "PartBlush",
+   "Name": "Blush"
+  },
+  {
+   "Id": "PartFringeR",
+   "Name": "FringeR"
+  },
+  {
+   "Id": "PartFringeL",
+   "Name": "FringeL"
+  }
+ ]
+}
